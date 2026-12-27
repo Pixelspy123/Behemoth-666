@@ -1,0 +1,102 @@
+binds {
+    // Applications
+    Mod+Return { spawn "zeditor"; }
+    Mod+T { spawn "kitty"; }
+    Mod+W { spawn "/opt/zen-browser-bin/zen-bin"; }
+    Mod+E { spawn "ski"; }
+
+    // Window management
+    Mod+F { fullscreen-window; }
+    Mod+D { maximize-window-to-edges; }
+    Mod+Ctrl+D { maximize-column; }
+    Mod+Shift+D { toggle-window-floating; }
+    Mod+Tab { toggle-overview; }
+    Mod+Q { close-window; }
+
+    // Screenshots
+    Print { spawn "serpantinum" "screenshot"; }
+    Shift+Print { spawn "serpantinum" "screenshot" "--edit"; }
+    Mod+Print { spawn "serpantinum" "screenshot" "--full"; }
+    Mod+Shift+Print { spawn "serpantinum" "screenshot" "--full" "--edit"; }
+
+    // Lock screen
+    XF86PowerOff { spawn "serpantinum" "lock"; }
+    Mod+L { spawn "serpantinum" "lock"; }
+
+    // Launcher
+    Mod+Space { spawn "serpantinum" "msg" "toggle" "launcher"; }
+
+    // Hardware brightness
+    XF86MonBrightnessDown { spawn "serpantinum" "brightness" "lower"; }
+    XF86MonBrightnessUp { spawn "serpantinum" "brightness" "raise"; }
+
+    // Hardware media and audio
+    XF86AudioPause { spawn "playerctl" "play-pause"; }
+    XF86AudioPlay { spawn "playerctl" "play-pause"; }
+    XF86AudioPrev { spawn "playerctl" "previous"; }
+    XF86AudioNext { spawn "playerctl" "next"; }
+    XF86AudioMicMute { spawn "serpantinum" "volume" "mic-toggle"; }
+    XF86AudioMute { spawn "serpantinum" "volume" "mute-toggle"; }
+    XF86AudioLowerVolume { spawn "serpantinum" "volume" "lower"; }
+    XF86AudioRaiseVolume { spawn "serpantinum" "volume" "raise"; }
+
+    // Serpantinum panels
+    Mod+Ctrl+R { spawn "serpantinum" "reload"; }
+    Mod+Ctrl+C { spawn "serpantinum" "msg" "toggle" "clipboard"; }
+    Mod+Ctrl+M { spawn "serpantinum" "msg" "toggle" "music"; }
+    Mod+Ctrl+B { spawn "serpantinum" "msg" "toggle" "system"; }
+    Mod+Ctrl+W { spawn "serpantinum" "msg" "toggle" "wallpaper"; }
+    Mod+Ctrl+S { spawn "serpantinum" "msg" "toggle" "calendar"; }
+    Mod+Ctrl+N { spawn "serpantinum" "msg" "toggle" "network"; }
+    Mod+Ctrl+V { spawn "serpantinum" "msg" "toggle" "volume"; }
+    Mod+Ctrl+H { spawn "serpantinum" "msg" "toggle" "settings"; }
+    Mod+Ctrl+A { spawn "serpantinum" "msg" "bar" "autohide"; }
+
+    // Focus navigation
+    Mod+Left { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Up { focus-window-or-workspace-up; }
+    Mod+Down { focus-window-or-workspace-down; }
+
+    // Move columns
+    Mod+Alt+Left { move-column-left; }
+    Mod+Alt+Right { move-column-right; }
+    Mod+Alt+Up { move-column-to-workspace-up; }
+    Mod+Alt+Down { move-column-to-workspace-down; }
+
+    // Resize
+    Mod+Ctrl+Left { set-column-width "-5%"; }
+    Mod+Ctrl+Right { set-column-width "+5%"; }
+    Mod+Ctrl+Up { set-window-height "-5%"; }
+    Mod+Ctrl+Down { set-window-height "+5%"; }
+
+    // Switch workspaces
+    Mod+1 { spawn "serpantinum" "msg" "workspace" "1"; }
+    Mod+2 { spawn "serpantinum" "msg" "workspace" "2"; }
+    Mod+3 { spawn "serpantinum" "msg" "workspace" "3"; }
+    Mod+4 { spawn "serpantinum" "msg" "workspace" "4"; }
+    Mod+5 { spawn "serpantinum" "msg" "workspace" "5"; }
+    Mod+6 { spawn "serpantinum" "msg" "workspace" "6"; }
+    Mod+7 { spawn "serpantinum" "msg" "workspace" "7"; }
+    Mod+8 { spawn "serpantinum" "msg" "workspace" "8"; }
+    Mod+9 { spawn "serpantinum" "msg" "workspace" "9"; }
+    Mod+0 { spawn "serpantinum" "msg" "workspace" "10"; }
+
+    // Move columns to workspaces
+    Mod+Alt+1 { spawn "serpantinum" "msg" "workspace" "1" "move"; }
+    Mod+Alt+2 { spawn "serpantinum" "msg" "workspace" "2" "move"; }
+    Mod+Alt+3 { spawn "serpantinum" "msg" "workspace" "3" "move"; }
+    Mod+Alt+4 { spawn "serpantinum" "msg" "workspace" "4" "move"; }
+    Mod+Alt+5 { spawn "serpantinum" "msg" "workspace" "5" "move"; }
+    Mod+Alt+6 { spawn "serpantinum" "msg" "workspace" "6" "move"; }
+    Mod+Alt+7 { spawn "serpantinum" "msg" "workspace" "7" "move"; }
+    Mod+Alt+8 { spawn "serpantinum" "msg" "workspace" "8" "move"; }
+    Mod+Alt+9 { spawn "serpantinum" "msg" "workspace" "9" "move"; }
+    Mod+Alt+0 { spawn "serpantinum" "msg" "workspace" "10" "move"; }
+
+    // Mouse navigation
+    Mod+MouseBack { focus-workspace-down; }
+    Mod+MouseForward { focus-workspace-up; }
+    Mod+WheelScrollUp cooldown-ms=150 { focus-column-left; }
+    Mod+WheelScrollDown cooldown-ms=150 { focus-column-right; }
+}

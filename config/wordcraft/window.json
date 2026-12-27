@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "windows": {
+    "wordcraft.main_window": {
+      "fullscreen": false,
+      "maximized": false,
+      "monitor": null,
+      "normal": {
+        "pos": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          951.0,
+          996.0
+        ]
+      },
+      "position_px": null,
+      "scale": 1.0,
+      "zoom": 1.0
+    }
+  }
+}

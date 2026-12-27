@@ -1,0 +1,38 @@
+layout {
+    gaps 6
+    border {
+        off
+
+        width 1
+
+        active-color "#ffffff"
+
+        urgent-color "#f9f06b"
+    }
+    focus-ring {
+        width 2
+
+        active-color "#f5c211"
+
+        urgent-color "#ffbe6f"
+    }
+    shadow {
+    }
+    tab-indicator {
+        off
+
+        gaps-between-tabs 2
+
+        gap 4
+
+        width 3
+    }
+    insert-hint {
+        color "#f6d32d"
+    }
+}
+
+layer-rule {
+    match namespace="^wallpaper-overview$"
+    place-within-backdrop true
+}

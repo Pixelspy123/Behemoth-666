@@ -1,0 +1,164 @@
+@OBSThemeMeta {
+    name: 'Nord Dark JetBrains';
+    id: 'com.ritom.Nord.Dark.JetBrains';
+    extends: 'com.obsproject.Yami';
+    author: 'Nord';
+    dark: 'true';
+}
+
+@OBSThemeVars {
+    /* Nord - Polar Night (deeper dark ramp) */
+    --grey8: #242933;
+    --grey7: #2e3440;
+    --grey6: #3b4252;
+    --grey5: #434c5e;
+    --grey4: #4c566a;
+    --grey3: #55607a;
+    --grey2: #616e88;
+    --grey1: #6e7b96;
+
+    --white1: #eceff4;
+    --white2: #e5e9f0;
+    --white3: #d8dee9;
+    --white4: #c2c8d3;
+    --white5: #aeb5c2;
+
+    --black1: #1a1c23;
+    --black2: #242933;
+    --black3: #2e3440;
+    --black4: #3b4252;
+    --black5: #434c5e;
+
+    --blue1: #8fbcbb;
+    --blue2: #88c0d0;
+    --blue3: #81a1c1;
+    --blue4: #5e81ac;
+    --blue5: #4c6f94;
+    --blue6: #3b5a7a;
+
+    --red1: #e6a5ad;
+    --red2: #d98a93;
+    --red3: #bf616a;
+    --red4: #a64f58;
+    --red5: #853f47;
+    --red6: #632e34;
+
+    --pink1: #e0b09a;
+    --pink2: #d99a82;
+    --pink3: #d08770;
+    --pink4: #b3735f;
+    --pink5: #945e4d;
+    --pink6: #73483b;
+
+    --teal1: #a3c9c7;
+    --teal2: #8fbcbb;
+    --teal3: #88c0d0;
+    --teal4: #81a1c1;
+    --teal5: #5e81ac;
+    --teal6: #4c6f94;
+
+    --purple1: #d0b8ca;
+    --purple2: #c2a3bc;
+    --purple3: #b48ead;
+    --purple4: #9a7a96;
+    --purple5: #7d617a;
+    --purple6: #5e485d;
+
+    --green1: #c5d4b9;
+    --green2: #b4c9a3;
+    --green3: #a3be8c;
+    --green4: #8ba578;
+    --green5: #708a61;
+    --green6: #556d4a;
+
+    --yellow1: #f5e3bc;
+    --yellow2: #f0d7a3;
+    --yellow3: #ebcb8b;
+    --yellow4: #c9a84a;
+    --yellow5: #a88833;
+    --yellow6: #8a6f2a;
+
+    --bg_window: var(--grey7);
+    --bg_base: var(--grey6);
+    --bg_preview: var(--grey8);
+
+    --primary: var(--blue3);
+    --primary_light: var(--blue2);
+    --primary_lighter: var(--blue1);
+    --primary_dark: var(--blue4);
+    --primary_darker: var(--blue5);
+
+    --warning: var(--yellow3);
+    --danger: var(--red3);
+
+    --text: var(--white1);
+    --text_light: var(--white1);
+    --text_muted: var(--white5);
+
+    --text_disabled: var(--text_muted);
+    --text_inactive: var(--white1);
+
+    --scrollbar_handle: var(--grey4);
+    --scrollbar_bg: var(--grey6);
+    --scrollbar_hover: var(--grey3);
+    --scrollbar_down: var(--grey2);
+    --scrollbar_border: var(--grey2);
+
+    --border_color: var(--grey4);
+
+    --input_bg: var(--grey4);
+    --input_bg_hover: var(--grey7);
+    --input_bg_focus: var(--grey7);
+
+    --list_item_bg_selected: var(--primary);
+    --list_item_bg_hover: var(--primary_light);
+
+    --input_border: var(--grey1);
+    --input_border_hover: var(--grey1);
+    --input_border_focus: var(--primary);
+
+    --button_bg: var(--input_bg);
+    --button_bg_hover: var(--grey3);
+    --button_bg_down: var(--grey7);
+    --button_bg_disabled: var(--grey6);
+
+    --button_border: var(--button_bg);
+    --button_border_hover: var(--grey1);
+    --button_border_focus: var(--grey1);
+
+    --tab_bg: var(--button_bg_disabled);
+    --tab_bg_hover: var(--button_bg_hover);
+    --tab_bg_down: var(--primary);
+    --tab_bg_disabled: var(--button_bg_disabled);
+
+    --tab_border: var(--border_color);
+    --tab_border_hover: var(--button_border_hover);
+    --tab_border_focus: var(--primary_lighter);
+    --tab_border_selected: var(--primary);
+
+    --palette_window: var(--bg_window);
+    --palette_windowText: var(--text);
+    --palette_base: var(--bg_base);
+
+    --palette_light: var(--grey2);
+    --palette_mid: var(--grey7);
+    --palette_dark: var(--grey6);
+
+    --palette_highlight: var(--primary);
+    --palette_highlightedText: var(--text);
+
+    --palette_text: var(--text);
+    --palette_link: var(--blue2);
+    --palette_linkVisited: var(--blue2);
+
+    --palette_button: var(--button_bg);
+    --palette_buttonText: var(--text);
+
+    --palette_text_active: var(--text);
+    --palette_text_disabled: var(--text_disabled);
+    --palette_text_inactive: var(--text_inactive);
+}
+
+QWidget {
+    font-family: "JetBrainsMono Nerd Font";
+}

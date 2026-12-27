@@ -1,0 +1,54 @@
+include "config/env.kdl"
+
+
+
+
+
+
+
+
+
+recent-windows {
+    highlight {
+        corner-radius 2
+    }
+}
+blur {
+    passes 1
+    offset 4.000000000000002
+    noise 0.25000000000000006
+
+    saturation 1.3877787807814457e-16
+}
+gestures {
+    hot-corners {
+    }
+}
+cursor {
+    xcursor-theme "Phainon"
+    xcursor-size 24
+    hide-when-typing
+}
+
+environment {
+    XCURSOR_PATH "/home/ritom/.local/share/icons:/usr/share/icons"
+    XCURSOR_THEME "Phainon"
+    XCURSOR_SIZE "24"
+}
+
+window-rule {
+    geometry-corner-radius 2
+    clip-to-geometry true
+    draw-border-with-background false
+    opacity 0.9
+    background-effect {
+        blur true
+        xray false
+    }
+}
+animations
+include "config/input.kdl"
+include "config/output.kdl"
+include "config/layout.kdl"
+include "config/autostart.kdl"
+include "config/keybinds.kdl"

@@ -1,0 +1,28 @@
+hotkey-overlay {
+    skip-at-startup
+}
+
+input {
+    focus-follows-mouse max-scroll-amount="33%"
+
+    workspace-auto-back-and-forth
+
+    warp-mouse-to-focus
+    keyboard {
+        numlock
+
+        xkb {
+            layout "us"
+            options "terminate:ctrl_alt_bksp,grp:alt_shift_toggle"
+        }
+    }
+    touchpad {
+        tap
+        natural-scroll
+        accel-profile "flat"
+        click-method "clickfinger"
+    }
+    mouse
+
+    trackpoint
+}

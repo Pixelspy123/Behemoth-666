@@ -1,0 +1,6 @@
+[Unit]
+Description=Sync Serpantinum wallpaper to SDDM
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/sync-serpantinum-sddm-wallpaper

@@ -1,0 +1,2 @@
+spawn-at-startup "serpantinumd" "start"
+spawn-at-startup "niri-float-sticky" "-title" "^Picture-in-Picture$"

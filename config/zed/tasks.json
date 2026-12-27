@@ -1,0 +1,13 @@
+[
+  {
+    "label": "Run Java",
+    "command": "mkdir -p /tmp/zed-java && javac -d /tmp/zed-java \"$ZED_FILE\" && java -cp /tmp/zed-java \"$(basename \"$ZED_FILE\" .java)\"",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "reveal_target": "dock",
+    "hide": "never",
+    "save": "current"
+  }
+]

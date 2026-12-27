@@ -1,0 +1,59 @@
+include "config/env.kdl"
+prefer-no-csd
+
+
+
+
+
+
+
+
+
+recent-windows {
+    highlight {
+        corner-radius 2
+    }
+}
+blur {
+    off
+    passes 0
+    offset 4.000000000000002
+    noise 0.25000000000000006
+    saturation 4.999999999999999
+}
+gestures {
+    hot-corners {
+    }
+}
+cursor {
+    xcursor-theme "Phainon"
+    xcursor-size 24
+    hide-when-typing
+}
+
+environment {
+    XCURSOR_PATH "/home/ritom/.local/share/icons:/usr/share/icons"
+    XCURSOR_THEME "Phainon"
+    XCURSOR_SIZE "24"
+}
+
+// Zen Picture-in-Picture
+window-rule {
+    match app-id=r#"^zen$"# title=r#"^Picture-in-Picture$"#
+    open-floating true
+}
+
+window-rule {
+    geometry-corner-radius 12
+    clip-to-geometry true
+    draw-border-with-background false
+    background-effect {
+        xray false
+    }
+}
+animations
+include "config/input.kdl"
+include "config/output.kdl"
+include "config/layout.kdl"
+include "config/autostart.kdl"
+include "config/keybinds.kdl"
